@@ -1,0 +1,1 @@
+User-agent: *\nAllow: /\nDisallow: /admin.html\n\nSitemap: https://thenuka8900.github.io/KAVITH-CONSTRUCTION-WEBSITE/sitemap.xml\n
